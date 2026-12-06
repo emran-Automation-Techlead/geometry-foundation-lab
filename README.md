@@ -1,5 +1,7 @@
 # Geometry Foundation Lab
 
+**[Live interactive demo on Hugging Face Spaces →](https://huggingface.co/spaces/EmranAIShaper/geometry-foundation-lab)**
+
 A small, fully self-contained geometric-vision lab: classical multi-view
 geometry (SfM), a self-supervised monocular depth model, classical point
 tracking, and a "3D as code" scene exporter — all built around a procedural
